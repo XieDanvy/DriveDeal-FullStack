@@ -1,0 +1,171 @@
+html{
+	background-color: #efe7e5;
+    color : black;
+}
+	
+header nav ul {
+    display: flex;
+    background-color: #222;
+    padding: 10px;
+}
+
+header nav ul li {
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: white;
+	text-decoration: none;
+}
+
+p{
+    line-height: 20px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.centre{
+	text-align : center;
+}
+
+.image{
+	width: 20%;
+    height: auto;
+}
+
+.accueil {
+    display: flex;
+    align-items: center;
+}
+
+.image_voiture{
+	width: auto;
+    height: auto;
+	margin-right: 20px;
+}
+
+.profil {
+    display: flex;
+    align-items: center;
+}
+
+.button {
+    background-color: blue;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin: 10px;
+    font-size: 16px;
+}
+
+.bouton {
+    background-color: green;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin: 10px;
+    font-size: 16px;
+}
+
+.alinea{
+	text-indent: 60px
+}
+
+#contactForm {
+            width: 100%;
+            max-width: 400px;
+            background: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            box-sizing: border-box;
+}
+
+label{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+input, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+button {
+    background-color: #007BFF;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+}
+
+footer{
+	background-color: black;
+	color: white;
+	width: 100%;
+	position: absolute;
+}
+nav ul div a.button {
+    background-color: #007BFF;
+    padding: 10px 15px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+nav ul div a.button:hover {
+    background-color: #0056b3;
+}
+.bouton-retour {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 16px;
+    background-color: #f0f0f0;
+    color: #333;
+    text-decoration: none;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.bouton-retour:hover {
+    background-color: #e0e0e0;
+}
+
+.profil dd > div:last-child {
+    margin-top: 30px !important;
+    display: block !important;
+}
+.bouton-paiement {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.bouton-paiement:hover {
+    background-color: #45a049;
+}
+
+.commentaires {
+    margin-top: 100px;  
+    padding: 20px;
+    background: #f8f9fa;
+    border-top: 1px solid #ddd; 
+}
